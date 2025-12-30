@@ -1,0 +1,17 @@
+.textarea::-webkit-scrollbar{
+    background-color: transparent;
+    width: 7px;
+}
+
+.textarea::-webkit-scrollbar-thumb{
+    background-color: rgba(255, 255, 255, 0.199);
+    border-radius: 10px;
+}
+
+.textarea::-webkit-scrollbar-corner{
+    display: none;
+}
+
+.textarea::-webkit-resizer{
+    display: none;
+}
